@@ -52,8 +52,6 @@ img{max-width:100%;display:block}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--blue-l);outline-offset:3px;border-radius:8px}
 .mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
-.skip{position:fixed;left:16px;top:-60px;z-index:200;background:var(--card);color:var(--ink);padding:10px 14px;border-radius:10px;text-decoration:none}
-.skip:focus{top:calc(12px + env(safe-area-inset-top,0px))}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 
 /* the world */
@@ -71,7 +69,6 @@ button{font:inherit;color:inherit}
 body.folded .lbl{opacity:0;pointer-events:none}
 @media (max-width:420px){.lbl .mono{display:none}}
 body.no-gl .labels{position:fixed;inset:50% 0 auto 0;transform:translateY(-50%);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;padding:0 16px;pointer-events:auto}
-body.gated .labels{visibility:hidden}
 body.no-gl .lbl{position:static;transform:none!important;font-size:16px;padding:14px 18px}
 
 /* header */
@@ -81,39 +78,18 @@ body.no-gl .lbl{position:static;transform:none!important;font-size:16px;padding:
 .wm{display:grid;gap:3px;text-decoration:none;line-height:1;padding:9px 16px;border-radius:999px;background:var(--hud);border:1px solid var(--hud-line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .wm small{font-size:10.5px;color:var(--hud-muted)}
 .wm b{font-size:13px;font-weight:600;letter-spacing:.22em}
-.snav{margin:0 auto;display:flex;gap:2px;padding:4px;border-radius:999px;background:var(--hud);border:1px solid var(--hud-line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);min-width:0;overflow-x:auto;scrollbar-width:none}
-.snav::-webkit-scrollbar{display:none}
-.snav button{all:unset;cursor:pointer;font-size:13.5px;color:var(--hud-muted);padding:8px 13px;border-radius:999px;white-space:nowrap}
-.snav button:hover{color:var(--hud-ink);background:rgba(255,255,255,.08)}
-.snav button[aria-current="true"]{color:#fff;background:var(--blue)}
-.snav button:focus-visible{outline:2px solid var(--blue-l);outline-offset:1px}
-.hdr .spacer{width:122px;flex:none}
-body.gated .snav{visibility:hidden}
-@media (max-width:820px){
-  .hdr{flex-wrap:wrap;row-gap:8px}
-  .hdr .spacer{display:none}
-  .snav{order:3;flex-basis:100%;margin:0}
-}
 
 /* overview HUD */
-.hud{position:fixed;z-index:10;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:14px;max-width:360px;transition:opacity .4s,transform .4s}
-.hud h1{font-size:clamp(44px,6vw,72px);letter-spacing:-.06em;line-height:.9}
-.hud .tag{font-size:17px;letter-spacing:-.01em;color:var(--hud-ink)}
-.hud .tag2{font-size:14px;color:var(--hud-muted);margin-top:4px}
-.desk{border-radius:18px;background:var(--hud);border:1px solid var(--hud-line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 14px;display:grid;gap:8px}
-.desk > .mono{color:var(--hud-muted);font-size:10.5px}
-.desk a{display:grid;gap:1px;text-decoration:none;padding:6px 8px;margin:0 -8px;border-radius:10px}
-.desk a:hover{background:rgba(255,255,255,.06)}
-.desk a b{font-weight:500;font-size:14.5px}
-.desk a span{font-size:12.5px;color:var(--hud-muted)}
+.hud{position:fixed;z-index:10;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 400px);top:calc(14px + env(safe-area-inset-top,0px));display:grid;gap:4px;justify-items:center;text-align:center;pointer-events:none;transition:opacity .4s,transform .4s}
+.hud h1{font-size:clamp(30px,3.6vw,46px);letter-spacing:-.05em;line-height:1}
+.hud .tag{font-size:16px;letter-spacing:-.01em;color:var(--hud-ink);margin-top:6px}
+.hud .tag2{font-size:13.5px;color:var(--hud-muted)}
 .hint{position:fixed;z-index:10;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font-size:12.5px;color:var(--hud-muted);text-align:right;transition:opacity .4s}
-body.folded .hud,body.folded .hint,body.gated .hud,body.gated .hint{opacity:0;pointer-events:none;transform:translateY(8px)}
-@media (max-width:820px){.hint{display:none}.desk{display:none}
-  .hud{max-width:none;right:max(16px,env(safe-area-inset-right,0px));bottom:auto;top:calc(112px + env(safe-area-inset-top,0px))}
-  .hud > div:first-child{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+body.folded .hud,body.folded .hint{opacity:0;pointer-events:none;transform:translateY(8px)}
+@media (max-width:820px){.hint{display:none}
+  .hud{left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));margin:0;width:auto;max-width:none;top:calc(64px + env(safe-area-inset-top,0px))}
   .lbl{font-size:12.5px;padding:5px 10px 5px 8px}
-  .hud h1{font-size:28px}.hud .tag{font-size:14px;color:var(--hud-muted)}.hud .tag2{display:none}
-  body .toast{top:calc(150px + env(safe-area-inset-top,0px))}
+  .hud h1{font-size:26px}.hud .tag{font-size:14px;color:var(--hud-muted);margin-top:2px}.hud .tag2{display:none}
   body .edbar{font-size:11px}}
 
 /* the fold (paper panel) */
@@ -391,44 +367,10 @@ body.ed-off .draft{text-decoration:none}
 .room .thought{border-top-color:var(--room-line)}
 .room .thought .mono{color:var(--room-accent)}
 
-/* gate */
-.gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:calc(84px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
-  background:radial-gradient(60% 60% at 50% 50%,rgba(4,6,11,.2),rgba(4,6,11,.75));overflow:auto}
-.note{position:relative;width:min(440px,100%);perspective:1400px;color-scheme:light}
-.note .flaps{position:absolute;inset:0;display:flex}
-.note .flaps i{opacity:1;animation:unfold .55s cubic-bezier(.2,.7,.2,1) both}
-.note .flaps i:first-child{animation-name:unfoldR}
-.note .flaps i:nth-child(2){animation-delay:.14s}
-.note .flaps i:last-child{animation-delay:.3s}
-.note .flaps i::after{opacity:0;transition:opacity .4s .5s}
-.note-in{position:relative;z-index:2;background:var(--paper);color:var(--ink);border-radius:24px;padding:26px 24px 22px;display:grid;gap:14px;box-shadow:0 40px 100px -30px rgba(0,0,0,.8);animation:noteIn .4s .6s both}
-@keyframes noteIn{from{opacity:0}to{opacity:1}}
-.note-in > .mono{color:var(--muted)}
-.note-in h1{font-size:64px;letter-spacing:-.065em;line-height:.9}
-.note-in .lede{font-size:20px;letter-spacing:-.02em;line-height:1.25;font-weight:500}
-.note-in > p{color:var(--muted);font-size:15px}
-.gform{display:grid;gap:10px;margin-top:4px}
-.gform label{font-size:13px;font-weight:500;display:flex;justify-content:space-between}
-.gform label small{color:var(--muted);font-weight:400}
-.gform input[type=email],.gform input[type=text]{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:#fff;color:var(--ink);width:100%}
-.gform input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
-.gform .chk{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;font-weight:400;line-height:1.4;cursor:pointer}
-.gform .chk input{width:18px;height:18px;margin:1px 0 0;accent-color:var(--blue)}
-.gform .go{border:0;cursor:pointer;padding:13px 18px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:15.5px;margin-top:4px}
-.gform .go:hover{background:#0047D6}
-.gform .go:disabled{opacity:.6;cursor:progress}
-.gform .go:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .err{font-size:13.5px;color:#B3261E}
 .fine{font-size:12.5px;color:var(--muted);line-height:1.5}
 .fine a{color:var(--ink)}
 .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
-.sent{display:grid;gap:10px}
-.sent h2{font-size:28px;letter-spacing:-.04em}
-.sent p{font-size:15px;color:var(--muted)}
-.sent p b{color:var(--ink);font-weight:500}
-.pv-btn{all:unset;cursor:pointer;justify-self:center;font-family:var(--mono);font-size:11.5px;color:var(--ed);border:1px dashed var(--ed-line);background:var(--ed-bg);padding:7px 12px;border-radius:999px}
-body.unlocking .gate{animation:gateOut .7s ease both}
-@keyframes gateOut{to{opacity:0;transform:scale(.96)}}
 
 /* preview bar */
 .edbar{position:fixed;z-index:60;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:6px;padding:5px 5px 5px 12px;border-radius:999px;background:#F2AE6B;color:#1C1408;font-size:12px;font-weight:500;box-shadow:0 12px 30px -12px rgba(0,0,0,.6)}
@@ -439,10 +381,7 @@ body.folded .edbar{left:max(16px,env(safe-area-inset-left,0px));transform:none}
 .todo ol{display:grid;gap:8px;counter-reset:t}
 .todo li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;font-size:14.5px;line-height:1.45;counter-increment:t}
 .todo li::before{content:counter(t,decimal-leading-zero);font-family:var(--mono);font-size:11px;color:var(--ed);padding-top:3px}
-.toast{position:fixed;z-index:70;left:50%;top:calc(80px + env(safe-area-inset-top,0px));transform:translateX(-50%);padding:10px 16px;border-radius:999px;background:var(--paper);color:var(--ink);font-size:14px;font-weight:500;box-shadow:0 20px 40px -20px rgba(0,0,0,.7);animation:toast 3.2s ease both}
-@keyframes toast{0%{opacity:0;transform:translate(-50%,-8px)}10%,80%{opacity:1;transform:translate(-50%,0)}100%{opacity:0}}
 noscript p{position:fixed;inset:auto 16px 16px;z-index:100;background:var(--paper);color:var(--ink);padding:14px;border-radius:14px}
-body.open-access .gate{display:none}
 </style>
 <!-- Metricool tracking -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"1cee7c048483c755bf33068ef043cebf"})});</script>
@@ -457,23 +396,17 @@ body.open-access .gate{display:none}
 <body>
 
 
-<a class="skip" href="#nav">Skip to the sections</a>
 <canvas id="world" aria-hidden="true"></canvas>
 <div class="labels" id="labels"></div>
 
 <header class="hdr">
   <a class="wm" href="https://asifazad.com" aria-label="Asif Azad, back to the homepage"><small>The Asif Azad</small><b>EXPERIENCE</b></a>
-  <nav class="snav" id="nav" aria-label="Space sections"></nav>
-  <span class="spacer" aria-hidden="true"></span>
 </header>
 
 <div class="hud" id="hud">
-  <div>
-    <h1>Space</h1>
-    <p class="tag">Things I build, keep, and come back to.</p>
-    <p class="tag2">Apps in progress, notes from doing the work, and a few things I just like.</p>
-  </div>
-  <div class="desk" id="desk" hidden><span class="mono">On my desk</span><div id="deskList"></div></div>
+  <h1>Sage’s Digital Garden</h1>
+  <p class="tag">Things I build, keep, and come back to.</p>
+  <p class="tag2">Apps in progress, notes from doing the work, and a few things I just like.</p>
 </div>
 <p class="hint" id="hint">Drag to look around. Click a light to step in.</p>
 
@@ -482,49 +415,19 @@ body.open-access .gate{display:none}
   <div class="fold-in" id="foldIn"></div>
 </section>
 
-<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateT">
-  <div class="note">
-    <div class="flaps" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="note-in">
-      <span class="mono">Digital Sage · Space</span>
-      <h1 id="gateT">Space</h1>
-      <p class="lede">Things I build, keep, and come back to.</p>
-      <p>Apps in progress, notes from doing the work, and a few things I just like. It opens for Digital Sage readers. Free.</p>
-      <form class="gform" id="gateForm" novalidate>
-        <label for="gName">First name <small>Optional</small></label>
-        <input type="text" id="gName" name="name" autocomplete="given-name" maxlength="80">
-        <label for="gEmail">Email</label>
-        <input type="email" id="gEmail" name="email" autocomplete="email" inputmode="email" required maxlength="254">
-        <input class="hp" type="text" id="gWeb" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="chk" for="gConsent"><input type="checkbox" id="gConsent" required><span>Send me Digital Sage by email. I can unsubscribe any time.</span></label>
-        <button class="go" type="submit" id="gGo">Email me the key</button>
-        <p class="err" id="gErr" role="alert" hidden></p>
-        <p class="fine">Your email goes to the Digital Sage list on Substack and to my own records. I don’t sell or share it. <a id="privacyLink" href="#space">Privacy</a></p>
-      </form>
-      <div class="sent" id="gateSent" hidden>
-        <h2 tabindex="-1" id="sentT">Check your inbox.</h2>
-        <p>I’ve sent a link to <b id="sentTo"></b>. Open it on this device and Space unlocks. The link works for 24 hours.</p>
-        <button type="button" class="linkish" id="gAgain">Use a different email</button>
-      </div>
-    </div>
-  </div>
-</div>
 <noscript><p>Space needs JavaScript to run. The rest of the site works without it: <a href="https://asifazad.com">asifazad.com</a></p></noscript>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 /* ============================================================
    CONFIG
-   MODE "preview": content is embedded below and the gate can be skipped.
-   MODE "live": content comes from /api/space after the email link sets a cookie.
+   MODE "preview": content is embedded below.
+   MODE "live": content comes from /space/content.json.
    ============================================================ */
 var CONFIG = {
   MODE: "live",
-  API: "/api",
   SPOTIFY_PLAYLIST_EMBED: "",   // [SPOTIFY_PLAYLIST_EMBED] playlist link or ID
-  PRIVACY_URL: "/privacy",
   ASSETS: "/assets/space/",
-  OPEN: true,                   // true = no sign-up: Space shows /space/content.json. Set false to bring the email gate back.
   DATA_URL: "/space/content.json"
 };
 
@@ -586,9 +489,8 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
   function st(s){ if(!s && !PREVIEW) return ""; return '<span class="st" data-s="'+esc(s||"")+'"><i></i>'+esc(s||"Status to confirm")+'</span>'; }
   function icon(slug){ var a=APP_STYLE[slug]||{}; return '<span class="app-ic" style="--hue:var('+a.hue+')" aria-hidden="true">'+(a.icon?'<img src="'+A+a.icon+'" alt="">':esc(a.letter))+'</span>'; }
 
-  /* ---------- nav + labels ---------- */
-  var nav = document.getElementById("nav"), labels = document.getElementById("labels");
-  nav.innerHTML = SECTIONS.map(function(s){return '<button type="button" data-go="'+s.id+'" aria-controls="fold">'+esc(s.short)+'</button>';}).join("");
+  /* ---------- labels ---------- */
+  var labels = document.getElementById("labels");
   labels.innerHTML = SECTIONS.map(function(s){return '<button type="button" class="lbl" data-go="'+s.id+'" tabindex="-1" aria-hidden="true"><i></i><span class="mono">[ '+s.n+' ]</span>'+esc(s.name)+'</button>';}).join("");
   var lblEls = {}; [].forEach.call(labels.children,function(b){lblEls[b.getAttribute("data-go")]=b;});
 
@@ -788,7 +690,6 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
     if(!was || was!==id){ fold.classList.remove("open","shut"); void fold.offsetWidth; fold.classList.add("open"); }
     state.active=id; state.sub=sub;
     body.classList.add("folded");
-    [].forEach.call(nav.children,function(b){ if(b.getAttribute("data-go")===id) b.setAttribute("aria-current","true"); else b.removeAttribute("aria-current"); });
     foldIn.scrollTop = 0;
     var tEl=document.getElementById("foldTitle"); if(tEl) setTimeout(function(){ try{tEl.focus({preventScroll:true});}catch(e){tEl.focus();} }, was?0:420);
     if(sub==="room"||sub==="music"){ setTimeout(function(){ var el=document.getElementById(sub); if(el) el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"}); }, was?50:700); }
@@ -800,7 +701,6 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
     fold.classList.remove("open"); fold.classList.add("shut");
     setTimeout(function(){ if(!state.active){ fold.hidden=true; fold.classList.remove("shut"); foldIn.innerHTML=""; } }, 260);
     body.classList.remove("folded");
-    [].forEach.call(nav.children,function(b){b.removeAttribute("aria-current");});
     world.focus(null);
     if(lastNav && lastNav.focus && document.body.contains(lastNav)) lastNav.focus();
   }
@@ -812,12 +712,6 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
   document.addEventListener("keydown",function(e){ if(e.key==="Escape" && state.active){ e.preventDefault(); closeFold(); } });
   window.addEventListener("hashchange", route);
 
-  /* ---------- desk ---------- */
-  function renderDesk(){
-    var d=(DATA.desk||[]).slice(0,3); if(!d.length) return;
-    document.getElementById("deskList").innerHTML=d.map(function(x){ var h=x.slug||""; return '<a href="#'+esc(h)+'" data-go="'+esc(h)+'"><span>'+esc(x.date)+'</span><b>'+esc(x.title)+'</b><span>'+esc(x.summary)+'</span></a>'; }).join("");
-    document.getElementById("desk").hidden=false;
-  }
 
   /* ============================================================
      THE WORLD (three.js). Decorative: every control above works without it.
@@ -1092,51 +986,17 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
     document.getElementById("edT").addEventListener("click",function(){ on=!on; body.classList.toggle("ed-off",!on); this.setAttribute("aria-pressed",on); this.textContent="Notes: "+(on?"on":"off"); try{localStorage.setItem("space-ed",on?"on":"off");}catch(e){} });
   }
 
-  /* ---------- gate ---------- */
-  var gate=document.getElementById("gate"), form=document.getElementById("gateForm"), err=document.getElementById("gErr");
-  body.classList.add("gated");
-  if(CONFIG.OPEN) body.classList.add("open-access");
-  if(CONFIG.PRIVACY_URL){ var pl=document.getElementById("privacyLink"); pl.href=CONFIG.PRIVACY_URL; pl.target="_blank"; pl.rel="noopener"; } else if(!PREVIEW) document.getElementById("privacyLink").remove();
-  function showErr(m){ err.textContent=m; err.hidden=false; }
-  function unlock(data, welcome){
-    DATA=data; renderDesk();
-    body.classList.add("unlocking");
-    setTimeout(function(){ gate.remove(); body.classList.remove("gated","unlocking"); if(world.ungate) world.ungate(); route();
-      if(welcome){ var tt=document.createElement("div"); tt.className="toast"; tt.setAttribute("role","status"); tt.textContent="You’re in. Welcome to Space."; body.appendChild(tt); setTimeout(function(){tt.remove();},3400); }
-    }, reduce?0:650);
+  /* ---------- open ---------- */
+  function openSpace(data){
+    DATA=data;
+    if(world.ungate) world.ungate();
+    route();
     if(PREVIEW) previewBar();
   }
-  form.addEventListener("submit",function(e){
-    e.preventDefault(); err.hidden=true;
-    var email=document.getElementById("gEmail").value.trim(), name=document.getElementById("gName").value.trim(), consent=document.getElementById("gConsent").checked, hp=document.getElementById("gWeb").value;
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ showErr("That email doesn’t look right. Check it and try again."); document.getElementById("gEmail").focus(); return; }
-    if(!consent){ showErr("Tick the box to get Digital Sage. That’s what opens Space."); document.getElementById("gConsent").focus(); return; }
-    var btn=document.getElementById("gGo"); btn.disabled=true; btn.textContent="Sending…";
-    function sent(){ form.hidden=true; document.getElementById("sentTo").textContent=email; document.getElementById("gateSent").hidden=false; document.getElementById("sentT").focus(); btn.disabled=false; btn.textContent="Email me the key"; }
-    if(PREVIEW){ setTimeout(sent, 500); return; }
-    fetch(CONFIG.API+"/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,name:name,consent:consent,website:hp,source:"Space"})})
-      .then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ if(!r.ok) throw new Error(j.error||"Something went wrong on my side. Try again in a minute."); sent(); }); })
-      .catch(function(x){ btn.disabled=false; btn.textContent="Email me the key"; showErr(x.message); });
-  });
-  if(window.matchMedia && matchMedia("(pointer: fine)").matches) setTimeout(function(){ var em=document.getElementById("gEmail"); if(em && document.body.contains(em)) em.focus({preventScroll:true}); }, reduce?0:900);
-  document.getElementById("gAgain").addEventListener("click",function(){ document.getElementById("gateSent").hidden=true; form.hidden=false; document.getElementById("gEmail").focus(); });
-
-  if(location.hash==="#expired") showErr("That link has expired or was already used. Enter your email and I’ll send a fresh one.");
-  if(PREVIEW){
-    var pv=document.createElement("button"); pv.type="button"; pv.className="pv-btn"; pv.textContent="Preview: open Space without email";
-    gate.querySelector(".note-in").appendChild(pv);
-    pv.addEventListener("click",function(){ unlock(SAMPLE, true); });
-  } else if(CONFIG.OPEN){
-    fetch(CONFIG.DATA_URL,{headers:{"Accept":"application/json"}})
-      .then(function(r){ if(r.ok) return r.json(); throw 0; })
-      .then(function(j){ unlock(j,false); })
-      .catch(function(){ body.classList.remove("open-access"); showErr("Space couldn’t load. Refresh the page to try again."); });
-  } else {
-    fetch(CONFIG.API+"/space",{credentials:"same-origin",headers:{"Accept":"application/json"}})
-      .then(function(r){ if(r.status===200) return r.json(); throw 0; })
-      .then(function(j){ unlock(j, location.hash==="#welcome"); })
-      .catch(function(){ /* stays locked */ });
-  }
+  fetch(CONFIG.DATA_URL,{headers:{"Accept":"application/json"}})
+    .then(function(r){ if(r.ok) return r.json(); throw 0; })
+    .then(openSpace)
+    .catch(function(){ var m=document.querySelector(".hud .tag2"); if(m) m.textContent="Space couldn’t load. Refresh the page to try again."; });
 })();
 </script>
 

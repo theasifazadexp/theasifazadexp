@@ -91,6 +91,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
 </style>
 <!-- Metricool tracking -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"1cee7c048483c755bf33068ef043cebf"})});</script>
+<style>/* analytics choice banner, matching the one the analytics script builds */
+.cnst{position:fixed;z-index:300;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:440px;margin:0 auto;background:var(--card,#fff);color:var(--ink,#141414);border:1px solid var(--line-2,rgba(0,0,0,.15));border-radius:18px;padding:14px 16px;box-shadow:0 24px 48px -24px rgba(0,0,0,.45);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:14px;line-height:1.45}
+.cnst p{flex:1 1 220px;margin:0}
+.cnst div{display:flex;gap:8px}
+.cnst button{font:inherit;font-size:13.5px;font-weight:500;border-radius:999px;padding:8px 14px;cursor:pointer;border:1px solid var(--line-2,rgba(0,0,0,.15));background:transparent;color:var(--ink,#141414)}
+.cnst button.ok{background:var(--ink,#141414);color:var(--page,var(--paper,#fff));border-color:var(--ink,#141414)}
+</style>
 </head>
 <body>
 
@@ -128,6 +135,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
     <h3>When you visit</h3>
     <ul>
       <li>Visit counts. Metricool, a web analytics service, counts visits and pages viewed. Its tracker doesn’t use cookies, doesn’t give you an ID and doesn’t store your IP address.</li>
+      <li>Google Analytics, only if you say yes. A short banner asks the first time you visit. If you accept, Google Analytics 4 counts visits and which links get clicked, and sets two cookies, <code>_ga</code> and <code>_ga_</code> followed by an ID, that last up to 2 years. If you say no, nothing is sent to Google. Your answer is saved in your own browser.</li>
       <li>Your light or dark theme choice, saved in your own browser so the site remembers it. It never leaves your device.</li>
       <li>Technical logs. Vercel, which hosts the site, may keep short-lived logs, such as IP address and the page requested, to run and protect the service.</li>
       <li>The Sage box on the homepage answers from text written into the page. What you type there isn’t sent anywhere or saved.</li>
@@ -136,7 +144,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
     <ul>
       <li>To send you Digital Sage.</li>
       <li>To open Space for you and keep it open on your device.</li>
-      <li>To see, in total, which pages people visit.</li>
+      <li>To see, in total, which pages people visit and which links they click.</li>
     </ul>
     <p>I don’t sell your information, rent it out or use it for advertising.</p>
     <h2>Who handles it for me</h2>
@@ -146,6 +154,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
       <li><strong>Resend</strong> (United States) sends the sign-in email.</li>
       <li><strong>Vercel</strong> (United States) hosts the site and its files.</li>
       <li><strong>Metricool</strong> (Spain) counts visits.</li>
+      <li><strong>Google</strong> counts visits with Google Analytics, only if you say yes.</li>
     </ul>
     <p>That means your information is stored and processed outside Bangladesh. Each service has its own privacy policy.</p>
     <h2>Other sites</h2>
@@ -155,11 +164,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
       <li>Signup details: while you’re subscribed. If you unsubscribe, your row is marked as unsubscribed. Ask me and I’ll delete it completely.</li>
       <li>Sign-in links: they stop working after 24 hours.</li>
       <li>The <code>space_pass</code> cookie: 180 days, or until you clear your cookies.</li>
+      <li>The Google Analytics cookies (<code>_ga</code> and <code>_ga_</code> plus an ID): up to 2 years, or until you clear your cookies.</li>
     </ul>
     <h2>Your choices</h2>
     <ul>
       <li>Unsubscribe any time with the link at the bottom of every Digital Sage email.</li>
       <li>Email hi@asifazad.com to see what I hold about you, correct it or have it deleted. I reply within 30 days.</li>
+      <li>Say No on the analytics banner and nothing is sent to Google. To change your answer later, clear this site’s data in your browser.</li>
       <li>Clear your browser’s cookies to close Space on that device.</li>
     </ul>
     <h2>Children</h2>
@@ -198,5 +209,6 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
 })();
 </script>
 
+<script src="/assets/analytics.js" defer></script>
 </body>
 </html>

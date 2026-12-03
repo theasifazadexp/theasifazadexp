@@ -117,6 +117,13 @@ main.wip{display:grid;justify-items:start;gap:0;min-height:min(62vh,560px);align
 </style>
 <!-- Metricool tracking -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"1cee7c048483c755bf33068ef043cebf"})});</script>
+<style>/* analytics choice banner, matching the one the analytics script builds */
+.cnst{position:fixed;z-index:300;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:440px;margin:0 auto;background:var(--card,#fff);color:var(--ink,#141414);border:1px solid var(--line-2,rgba(0,0,0,.15));border-radius:18px;padding:14px 16px;box-shadow:0 24px 48px -24px rgba(0,0,0,.45);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:14px;line-height:1.45}
+.cnst p{flex:1 1 220px;margin:0}
+.cnst div{display:flex;gap:8px}
+.cnst button{font:inherit;font-size:13.5px;font-weight:500;border-radius:999px;padding:8px 14px;cursor:pointer;border:1px solid var(--line-2,rgba(0,0,0,.15));background:transparent;color:var(--ink,#141414)}
+.cnst button.ok{background:var(--ink,#141414);color:var(--page,var(--paper,#fff));border-color:var(--ink,#141414)}
+</style>
 </head>
 <body>
 
@@ -156,5 +163,6 @@ main.wip{display:grid;justify-items:start;gap:0;min-height:min(62vh,560px);align
   lab();
 })();
 </script>
+<script src="/assets/analytics.js" defer></script>
 </body>
 </html>

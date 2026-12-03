@@ -1,0 +1,23 @@
+.xexperience{width:100%;max-width:100%;text-align:left;color:var(--ink)}
+.xexperience .phone.xphone{width:min(100%,390px);max-width:none;margin-inline:auto;border-radius:32px}
+.xexperience .xphone .scr{min-height:0;height:auto;aspect-ratio:auto;background:#f6f7f9;color:#161820}
+.x-bread .xphone .scr{background:#f7f2ea}.x-be .xphone .scr{background:#f2f5f3}.x-typo .xphone .scr{background:#f4f4f7}
+.xexperience .xphone .pad{padding:12px 14px 16px;gap:10px;align-content:start;min-height:0}
+.xexperience :is(.xhead,.xrow,.xsummary,.xprogress span){display:flex;align-items:center;justify-content:space-between;gap:8px}
+.xexperience .xhead{align-items:flex-start}.xexperience .xhead h4{font-size:17px}.xexperience h4{font-size:15px;margin:0;color:#161820}
+.xexperience :is(.xpanel,.xlist){display:grid;gap:6px;min-width:0}.xexperience .xpanel{padding:10px 11px;border-radius:14px;background:rgba(255,255,255,.8)}
+.xexperience .xlist{padding:0;margin:0;list-style:none}.xexperience .xrow{flex-wrap:wrap;padding:6px 0;border-bottom:1px solid #1518201a;font-size:14px}
+.xexperience .xrow:last-child{border-bottom:0}.xexperience .xrow>span:first-child{flex:1 1 9ch;min-width:0}
+.xexperience .xtext{overflow-wrap:anywhere}.xexperience .xdone .xtext{text-decoration:line-through;color:#4c535f}
+.xexperience small,.xexperience .xempty,.xexperience .xstatus{color:#4c535f;font-size:13px;margin:0}
+.xexperience .xrow small{display:block}.xexperience .xstatus{min-height:1.4em}.xexperience .xbig{font-size:26px;white-space:normal;overflow-wrap:anywhere}
+.xexperience :is(.xactions,.xchoices,.xform){display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.xexperience .xform{margin:0}.xexperience .xform input{flex:1 1 145px;min-width:0}
+.xexperience :is(button, input, select, textarea){font:inherit;font-size:14px;min-height:36px;line-height:1.2}
+.xexperience :is(input, select, textarea){color:#161820;background:white;border:1px solid #15182040;border-radius:9px;padding:7px 8px}
+.xexperience :is(input, select, textarea):focus-visible,.xexperience button:focus-visible{outline:2px solid var(--hue,#0055ff);outline-offset:2px}
+.xexperience button{cursor:pointer;border:1px solid #16182024;color:#161820;background:#fff;padding:5px 8px;border-radius:9px}
+.xexperience button:hover{background:#e9ebf0}.xexperience button[aria-pressed=true],.xexperience button[type=submit]{background:#21252e;color:#fff;border-color:#21252e}
+.xexperience .xprogress{min-width:0;font-size:14px}.xexperience progress{width:100%;accent-color:var(--hue,#2b8462);height:10px}
+.xexperience .xcompose{display:grid;gap:5px;font-size:14px}.xexperience textarea{width:100%;max-width:100%;min-height:54px;resize:vertical}
+@media(max-width:385px){.xexperience .xphone .pad{padding-inline:9px}.xexperience :is(button,input,select,textarea){font-size:16px}.xexperience button{min-height:40px}}

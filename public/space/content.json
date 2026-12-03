@@ -1,0 +1,198 @@
+{
+ "desk": [
+  {
+   "title": "Sir, redesign prototype",
+   "date": "",
+   "summary": "Capture and Top 3, with light that follows the time of day.",
+   "slug": "sir"
+  },
+  {
+   "title": "Bedroom, Concept 1",
+   "date": "",
+   "summary": "One room, four walls, four jobs.",
+   "slug": "room"
+  },
+  {
+   "title": "The Decluttering Guide & Checklist",
+   "date": "",
+   "summary": "The most recently updated doc in the Knowledge Library.",
+   "slug": "knowledge"
+  }
+ ],
+ "apps": [
+  {
+   "slug": "sir",
+   "title": "Sir",
+   "status": "Prototype",
+   "date": "",
+   "summary": "A personal assistant that catches what’s on my mind and puts the day’s top three in view.",
+   "why": "",
+   "does": [
+    "Brain Dump: get a thought out in one line and sort it later.",
+    "Top 3: the three things that matter today, across life and work. Not thirty.",
+    "Reads Calendar, Reminders and Health on the device, so the day is already filled in.",
+    "Ask Sir answers questions with Apple’s on-device model.",
+    "No account, no login. The data stays on your device."
+   ],
+   "stands": "Prototype. The redesign is in progress: light that follows the time of day, separate notebooks for life and work. Built for iPhone, iPad and Mac.",
+   "video": "",
+   "poster": ""
+  },
+  {
+   "slug": "bread",
+   "title": "Bread",
+   "status": "Concept",
+   "date": "",
+   "summary": "A wallet that keeps money next to the day it happened.",
+   "why": "",
+   "does": [
+    "Cash in and cash out, logged against the day.",
+    "Each day shows what came in, what went out, and what’s left.",
+    "Started as a notebook inside Sir."
+   ],
+   "stands": "Concept. It may grow into its own app.",
+   "video": "",
+   "poster": ""
+  },
+  {
+   "slug": "be",
+   "title": "BE",
+   "status": "Concept",
+   "date": "",
+   "summary": "A health companion built on Apple Health. No account, and the data stays on your phone.",
+   "why": "",
+   "does": [
+    "Connects Apple Watch, and Fitbit through Google Health.",
+    "Imports up to 12 months of history to set 30- and 90-day baselines.",
+    "Writes a plain-language summary of where you stand, then suggests targets.",
+    "Home shows rings, plan progress, vitals, calories, macros and water, with one short nudge a day."
+   ],
+   "stands": "Concept. The onboarding flow and the home screen are planned. Nothing is released.",
+   "video": "",
+   "poster": ""
+  },
+  {
+   "slug": "typo",
+   "title": "Typo",
+   "status": "Concept",
+   "date": "",
+   "summary": "Everything you type again, one tap away.",
+   "why": "",
+   "does": [
+    "Save a snippet once and it lands in Recents.",
+    "The Typo keyboard sends any saved snippet with one tap.",
+    "Dictate, then Polish to clean up the text."
+   ],
+   "stands": "Concept, with a first-look film.",
+   "video": "",
+   "poster": ""
+  }
+ ],
+ "knowledge": [
+  {
+   "slug": "templates",
+   "title": "Templates",
+   "example": "60 day content lock in",
+   "use": "",
+   "also": [
+    "Life audit",
+    "Gamified Habit Tracker"
+   ],
+   "link": "https://app.notion.com/p/digital-sage/345d2b548b0880a784c3c798a95a17ba?v=345d2b548b08804bb0d3000c6445b7b1",
+   "linkLabel": "Open Templates in Notion"
+  },
+  {
+   "slug": "guides",
+   "title": "Guides",
+   "example": "WTF is Social Media Algorithms (The Only Guide You Need)",
+   "use": "",
+   "also": [
+    "Digital Reset Checklist",
+    "Digital Products: Starter Kit",
+    "How to be an Authority",
+    "The Decluttering Guide & Checklist"
+   ],
+   "link": "https://app.notion.com/p/digital-sage/345d2b548b0880a784c3c798a95a17ba?v=345d2b548b08804bb0d3000c6445b7b1",
+   "linkLabel": "Open Guides in Notion"
+  },
+  {
+   "slug": "resources",
+   "title": "Resources",
+   "example": "The Creator Monetization Workbook",
+   "use": "",
+   "also": [
+    "The Creative Business Canvas",
+    "Dopamine Detox",
+    "Steve Jobs by Walter Isaacson, book notes"
+   ],
+   "link": "https://app.notion.com/p/digital-sage/345d2b548b0880a784c3c798a95a17ba?v=345d2b548b08804bb0d3000c6445b7b1",
+   "linkLabel": "Open Resources in Notion"
+  }
+ ],
+ "projects": [
+  {
+   "slug": "bhai-brothers",
+   "title": "Bhai Brothers Ltd.",
+   "date": "",
+   "status": "Archived",
+   "what": "Sketches and videos on YouTube, made while Bangladesh’s creator economy was still taking shape.",
+   "did": "",
+   "now": "Archived. The videos are still up.",
+   "lesson": "",
+   "media": "",
+   "mediaAlt": "",
+   "link": "https://youtube.com/playlist?list=PLJcvzJB3sqWax4yRAXUcfeQGgTvuwsiq2",
+   "linkLabel": "Watch the archive"
+  },
+  {
+   "slug": "bedeshi",
+   "title": "BeDeshi",
+   "date": "",
+   "status": "Archived",
+   "what": "A vetted community for Bengali creators. 800 people applied and 200 got in.",
+   "did": "",
+   "now": "It went quiet for nearly two years, then grew into ONER Club.",
+   "lesson": "A community needs a clear promise, a reason to come back, and a rhythm someone can keep running.",
+   "media": "",
+   "mediaAlt": "",
+   "link": "",
+   "linkLabel": ""
+  },
+  {
+   "slug": "oner-club",
+   "title": "ONER Club",
+   "date": "",
+   "status": "Live",
+   "what": "The community BeDeshi grew into.",
+   "did": "",
+   "now": "Live. It runs today as the Experience Community on WhatsApp.",
+   "lesson": "",
+   "media": "",
+   "mediaAlt": "",
+   "link": "",
+   "linkLabel": ""
+  }
+ ],
+ "business": {
+  "title": "The Limitless Company",
+  "date": "",
+  "summary": "YouTube channels, run as a business.",
+  "what": "60 automated YouTube channels across different genres, produced and published by a 17-person remote team in Bangladesh, the UK and Canada.",
+  "did": "I founded it, then backed it as an investor. I’ve since handed it to my business partner, who runs it. Now I advise.",
+  "now": "The 60 channels and the 17-person team are still running (December 2026)."
+ },
+ "hobbies": {
+  "music": {
+   "summary": "One playlist I keep coming back to.",
+   "why": ""
+  },
+  "room": {
+   "summary": "One room, four walls, four jobs.",
+   "date": "",
+   "status": "Concept",
+   "why": "In 2020 I turned a bedroom into a workspace so I could start again on my own. This concept goes the other way. The desk leaves, and each wall gets one job: sleep, watch, store, get ready.",
+   "lesson": "Give each wall one job.",
+   "photos": []
+  }
+ }
+}

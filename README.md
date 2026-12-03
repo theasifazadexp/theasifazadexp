@@ -10,6 +10,10 @@ public/          The website. Vercel serves this folder.
   assets/        Styles, scripts, images, fonts, share cards (/assets/og/)
   robots.txt, sitemap.xml
 api/latest.js    Live feed for "Watch, read, listen" and /features (YouTube, Substack, podcast)
+api/feed.js      Live feed for the new homepage (same sources; api/latest.js stays for /features and /space)
+api/page.js      Reads a plain page (Privacy) from Notion; the page shows its built-in text if Notion is not set up
+lib/core.js      Shared helpers for api/page.js
+public/privacy/, sage/, links/   Privacy page, plus two "Live in 2027" placeholders (hidden from search)
 vercel.json      Output folder, redirects, security and cache headers
 package.json     Marks api/ as modern JavaScript modules. No dependencies, nothing to install
 ```
@@ -20,7 +24,7 @@ There is no build step. Vercel serves `public/` as it is and runs `api/latest.js
 
 1. **Replace the repository contents.** Delete the old Netlify files (`netlify.toml`, the `netlify/` folder) and everything else from the previous upload. Add everything from this folder, keeping the structure above. Commit to the production branch (usually `main`).
 2. **Import the project.** In Vercel: Add New, Project, then pick this GitHub repository.
-3. **Check the settings.** Framework Preset: Other. Root Directory: the repository root. Build command and install command: leave empty. Output Directory: `public` (already set in `vercel.json`). No environment variables are needed. Click Deploy.
+3. **Check the settings.** Framework Preset: Other. Root Directory: the repository root. Build command and install command: leave empty. Output Directory: `public` (already set in `vercel.json`). No environment variables are needed. Optional: `NOTION_TOKEN` and `NOTION_PAGES_DB` make `/privacy` read its text from Notion. Click Deploy.
 4. **Open the preview address** Vercel gives you (`something.vercel.app`) and run the checklist below before pointing the domain.
 
 ## Connect asifazad.com

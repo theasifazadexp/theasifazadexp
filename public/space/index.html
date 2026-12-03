@@ -392,6 +392,7 @@ noscript p{position:fixed;inset:auto 16px 16px;z-index:100;background:var(--pape
 .cnst button{font:inherit;font-size:13.5px;font-weight:500;border-radius:999px;padding:8px 14px;cursor:pointer;border:1px solid var(--line-2,rgba(0,0,0,.15));background:transparent;color:var(--ink,#141414)}
 .cnst button.ok{background:var(--ink,#141414);color:var(--page,var(--paper,#fff));border-color:var(--ink,#141414)}
 </style>
+<link rel="stylesheet" href="/assets/space-experience.css">
 </head>
 <body>
 
@@ -418,6 +419,7 @@ noscript p{position:fixed;inset:auto 16px 16px;z-index:100;background:var(--pape
 <noscript><p>Space needs JavaScript to run. The rest of the site works without it: <a href="https://asifazad.com">asifazad.com</a></p></noscript>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="/assets/space-experience.js"></script>
 <script>
 /* ============================================================
    CONFIG
@@ -509,41 +511,6 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
       '<button type="button" data-go="'+prev.id+'" aria-label="Previous: '+esc(prev.name)+'">←</button>'+
       '<button type="button" data-go="'+next.id+'" aria-label="Next: '+esc(next.name)+'">→</button>'+
       '<button type="button" data-close aria-label="Close and go back to Space">×</button></div>'; }
-  function mock(slug){
-    if(slug==="sir") return '<div class="phone"><div class="scr"><div class="sbar"><span>9:20</span><i></i></div><div class="pad">'+
-      '<div class="sir-hd"><img src="'+A+'sir-icon.webp" alt=""><div><b>Good morning</b><small>Thursday · work 10:00–19:00</small></div></div>'+
-      '<div class="sir-top"><div class="h"><span>TOP 3</span><em>1/3</em></div><ol>'+
-      '<li class="done"><i></i><span>Thirty-minute walk<small>Life · 07:30</small></span><b>1</b></li>'+
-      '<li class="w"><i></i><span>Cut the episode intro<small>Work · 11:00</small></span><b>2</b></li>'+
-      '<li class="w"><i></i><span>Draft this week’s essay<small>Work · 15:00</small></span><b>3</b></li></ol>'+
-      '<p class="q">Three things. Not thirty.</p></div>'+
-      '<div class="sir-dump"><small>Brain Dump · 3 today</small><p>Ask about the studio booking</p><p>Episode idea: saying no to good offers</p><p>Buy a longer USB-C cable</p></div>'+
-      '<div class="sir-cap"><span>Dump a thought…</span><b>+</b></div></div>'+
-      '<div class="tabs"><span class="on">Home</span><span>Life</span><span>Work</span><span>Dump</span><span>Review</span></div></div></div>';
-    if(slug==="bread") return '<div class="phone"><div class="scr" style="background:#F7F2EA"><div class="sbar"><span>21:05</span><i></i></div><div class="pad">'+
-      '<div class="br-hd"><small>Thursday 3 December</small><b>৳ 9,650 left</b></div>'+
-      '<div class="br-io"><div class="in"><small>Cash in</small><b>৳ 12,000</b></div><div><small>Cash out</small><b>৳ 2,350</b></div></div>'+
-      '<ul class="br-list"><li class="in"><span>Client payment</span><b>+12,000</b></li><li><span>Groceries</span><b>−1,450</b></li><li><span>Internet bill</span><b>−500</b></li><li><span>Coffee</span><b>−320</b></li><li><span>Rickshaw</span><b>−80</b></li></ul>'+
-      '<div class="br-wk" aria-hidden="true"><span><i style="height:22px"></i>M</span><span><i style="height:34px"></i>T</span><span><i style="height:14px"></i>W</span><span class="today"><i style="height:40px"></i>T</span><span><i style="height:6px"></i>F</span><span><i style="height:6px"></i>S</span><span><i style="height:6px"></i>S</span></div></div>'+
-      '<div class="tabs"><span class="on">Today</span><span>Week</span><span>Journal</span></div></div></div>';
-    if(slug==="be") return '<div class="phone"><div class="scr" style="background:#F2F5F3"><div class="sbar"><span>08:10</span><i></i></div><div class="pad">'+
-      '<div class="sir-hd"><div><b>Today</b><small>Week 2 of your plan</small></div></div>'+
-      '<div class="be-rings"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-width="9" stroke-linecap="round" transform="rotate(-90 50 50)">'+
-      '<circle cx="50" cy="50" r="41" stroke="#DDE7E1"/><circle cx="50" cy="50" r="41" stroke="#2B8462" pathLength="100" stroke-dasharray="72 100"/>'+
-      '<circle cx="50" cy="50" r="29" stroke="#E4E1F3"/><circle cx="50" cy="50" r="29" stroke="#6150CC" pathLength="100" stroke-dasharray="88 100"/>'+
-      '<circle cx="50" cy="50" r="17" stroke="#DCE8F5"/><circle cx="50" cy="50" r="17" stroke="#2F7FD0" pathLength="100" stroke-dasharray="64 100"/></g></svg>'+
-      '<ul><li><i style="background:#2B8462"></i>Move 72%</li><li><i style="background:#6150CC"></i>Sleep 88%</li><li><i style="background:#2F7FD0"></i>Water 1.6 of 2.5 L</li></ul></div>'+
-      '<div class="be-plan"><small>Plan progress · week 2 of 8</small><div class="be-bar"><i></i></div></div>'+
-      '<div class="be-vit"><div><small>Resting heart rate</small><b>62 bpm</b></div><div><small>Sleep</small><b>7 h 10 m</b></div><div><small>Steps</small><b>8,420</b></div><div><small>Calories</small><b>1,640 kcal</b></div></div>'+
-      '<p class="be-nudge">You slept 40 minutes under your 30-day average. Keep today’s workout light.</p></div>'+
-      '<div class="tabs"><span class="on">Home</span><span>Plan</span><span>Vitals</span><span>Food</span></div></div></div>';
-    if(slug==="typo") return '<div class="phone"><div class="scr" style="background:#F4F4F7"><div class="sbar"><span>14:32</span><i></i></div><div class="pad" style="align-content:end">'+
-      '<p class="ty-msg">Kicho hobana. Sending the files tonight.</p><div class="ty-in"><span>Message</span><span>↑</span></div></div>'+
-      '<div class="ty-kb"><div class="ty-chips"><span class="on">Recents</span><span>Pinned</span><span>Polish</span></div>'+
-      '<div class="ty-rec"><div><span>hi@asifazad.com</span><small>Email</small></div><div><span>cal.com/asifazad/disco</span><small>Link</small></div><div><span>Thanks, got it. I’ll reply by tonight.</span><small>Reply</small></div></div>'+
-      '<div class="ty-keys" aria-hidden="true">'+new Array(31).join("<i></i>")+'</div></div></div></div>';
-    return "";
-  }
   function renderApps(sub){
     var sec=SECTIONS[0], apps=DATA.apps||[];
     if(sub){
@@ -554,9 +521,9 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
       else if(PREVIEW && VIDEO_SLOT[a.slug]) v='<div class="vslot ed-slot"><b>'+VIDEO_SLOT[a.slug][0]+'</b>Reserved for an approved video. The live page shows the mockup until it arrives.<br>'+esc(VIDEO_SLOT[a.slug][1])+'</div>';
       return head(sec)+'<div class="fb av" style="--hue:var('+st0.hue+')">'+
         '<button type="button" class="linkish" data-go="apps">← All apps</button>'+
-        '<div class="av-top">'+icon(a.slug)+'<h2 id="foldTitle" tabindex="-1">'+esc(a.title)+'</h2>'+st(a.status)+(a.date?'<span class="mono" style="color:var(--muted)">'+esc(a.date)+'</span>':"")+'</div>'+
+        '<div class="av-top">'+icon(a.slug)+'<h2 id="foldTitle" tabindex="-1">'+esc(a.title)+'</h2>'+st("In the making")+(a.date?'<span class="mono" style="color:var(--muted)">'+esc(a.date)+'</span>':"")+'</div>'+
         '<p class="line">'+esc(a.summary)+'</p>'+
-        '<div class="av-mock">'+mock(a.slug)+'<p class="mockcap">'+(a.status==="Prototype"?"Prototype screen":"Concept screen")+' · sample data</p></div>'+
+        '<div class="av-mock"><h3 class="mockcap">Experience here</h3><div data-experience></div><p class="mockcap">Download or don’t. Apps and digital products are in the making. Launch planned for 2027.</p></div>'+
         (t(a.why)?'<div class="blk"><h3>Why it exists</h3>'+t(a.why)+'</div>':"")+
         '<div class="blk"><h3>What it does</h3><ul>'+(a.does||[]).map(function(d){return "<li>"+esc(d)+"</li>";}).join("")+'</ul></div>'+
         (a.stands?'<div class="blk"><h3>Where it stands</h3><p>'+esc(a.stands)+'</p></div>':"")+
@@ -567,7 +534,7 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
         '<div class="av-nav"><button type="button" class="linkish" data-go="'+prev.slug+'">← '+esc(prev.title)+'</button><button type="button" class="linkish" data-go="'+next.slug+'">'+esc(next.title)+' →</button></div></div>';
     }
     return head(sec)+'<div class="fb"><h2 id="foldTitle" tabindex="-1">'+esc(sec.line)+'</h2><p class="lede">Open one to see why it exists, what it does, and where it stands.</p>'+
-      '<div class="tiles">'+apps.map(function(a){return '<button type="button" class="tile" data-go="'+a.slug+'"><span class="top">'+icon(a.slug)+st(a.status)+'</span><b>'+esc(a.title)+'</b><p>'+esc(a.summary)+'</p></button>';}).join("")+'</div>'+
+      '<div class="tiles">'+apps.map(function(a){return '<button type="button" class="tile" data-go="'+a.slug+'"><span class="top">'+icon(a.slug)+st("In the making")+'</span><b>'+esc(a.title)+'</b><p>'+esc(a.summary)+'</p></button>';}).join("")+'</div>'+
       '<p class="thought"><span class="mono">Worth keeping</span><q>Ugly before beautiful.</q></p></div>';
   }
   function renderKnowledge(){
@@ -686,6 +653,7 @@ var RIB_SEGS=[ /* SVG cubic segments in a 240x160 box: x0,y0,x1,y1,x2,y2,x3,y3, 
     var was = state.active;
     var html = id==="apps"?renderApps(sub&&APP_SLUGS.indexOf(sub)>=0?sub:null) : id==="knowledge"?renderKnowledge() : id==="projects"?renderProjects() : id==="business"?renderBusiness() : id==="hobbies"?renderHobbies() : renderTodo();
     foldIn.innerHTML = html; wireFold(id);
+    if(id==="apps" && sub && window.SpaceExperiences) window.SpaceExperiences.mount(foldIn.querySelector("[data-experience]"),sub);
     fold.hidden = false;
     if(!was || was!==id){ fold.classList.remove("open","shut"); void fold.offsetWidth; fold.classList.add("open"); }
     state.active=id; state.sub=sub;

@@ -1,24 +1,4 @@
 {
- "desk": [
-  {
-   "title": "Sir, redesign prototype",
-   "date": "",
-   "summary": "Capture and Top 3, with light that follows the time of day.",
-   "slug": "sir"
-  },
-  {
-   "title": "Bedroom, Concept 1",
-   "date": "",
-   "summary": "One room, four walls, four jobs.",
-   "slug": "room"
-  },
-  {
-   "title": "The Decluttering Guide & Checklist",
-   "date": "",
-   "summary": "The most recently updated doc in the Knowledge Library.",
-   "slug": "knowledge"
-  }
- ],
  "apps": [
   {
    "slug": "sir",

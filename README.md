@@ -14,6 +14,7 @@ api/feed.js      Live feed for the new homepage (same sources; api/latest.js sta
 api/page.js      Reads a plain page (Privacy) from Notion; the page shows its built-in text if Notion is not set up
 lib/core.js      Shared helpers for api/page.js
 public/privacy/, sage/, links/   Privacy page, plus two "Live in 2027" placeholders (hidden from search)
+public/space/     Space (3D page). Open to everyone for now: it shows content.json, a snapshot of the Public rows in Notion > Space Entries (text starting DRAFT: is left out). To bring the email sign-up back, set OPEN to false in index.html and add the Space settings in Vercel.
 vercel.json      Output folder, redirects, security and cache headers
 package.json     Marks api/ as modern JavaScript modules. No dependencies, nothing to install
 ```

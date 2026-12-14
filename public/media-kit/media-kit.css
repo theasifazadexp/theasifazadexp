@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+:root{--bg:#0a0a0a;--ink:#fff;--muted:#bbb;--line:#393939;--blue:#245bff;color-scheme:dark}
+:root.light{--bg:#f5f3ef;--ink:#000;--muted:#555;--line:#ccc;color-scheme:light}
+body{margin:auto;width:min(90%,1100px);background:var(--bg);color:var(--ink);font:16px/1.55 Inter,sans-serif}
+a,button{color:inherit;text-decoration:none;font-weight:600}
+button{background:none;border:0;padding:10px 5px;cursor:pointer;font:inherit;font-size:14px}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}
+nav,header,.row{display:flex;align-items:center;gap:16px}
+nav,footer{padding:20px 0;font-size:14px}
+nav a{margin-right:auto}
+header,section,footer{border-top:1px solid var(--line);padding-block:clamp(36px,6vw,80px)}
+header{justify-content:space-between;gap:6%}
+img{width:39%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;filter:grayscale(1)}
+small,time,.note{font-size:13px;color:var(--muted)}
+small{text-transform:uppercase;letter-spacing:.12em}
+h1,h2,h3,strong{font-family:Montserrat,Inter,sans-serif;letter-spacing:-.045em;line-height:1.15;margin:0}
+h1{font-size:clamp(60px,9vw,124px);line-height:.94;font-weight:800;margin:24px 0}
+span{color:var(--blue)}
+h2{font-size:clamp(32px,4vw,56px);margin-bottom:24px}
+h3{font-size:22px}
+p{color:var(--muted);max-width:60ch;font-size:18px}
+.cta{display:inline-block;background:var(--blue);color:white;padding:14px 23px;border-radius:50px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
+article,.row{border-top:1px solid var(--line);padding:22px 0}
+article p{font-size:15px}
+strong{display:block;font-size:clamp(32px,4vw,54px);margin:22px 0 4px}
+.row{justify-content:space-between}
+b{text-align:right;max-width:65%;overflow-wrap:anywhere}
+:lang(bn) h2,:lang(bn) h3{line-height:1.4;letter-spacing:0}
+@media(max-width:760px){
+.grid{grid-template-columns:1fr;gap:0}
+header{flex-direction:column;align-items:start;gap:32px}
+img{width:100%;aspect-ratio:5/4;object-position:50% 35%}
+nav{gap:8px}nav button{font-size:12px}
+}
+@media print{
+:root, :root.light{--bg:white;--ink:black;--muted:#444;--line:#aaa}
+nav,header .cta,footer{display:none}
+header,section,article,.row{padding:8px 0;break-inside:avoid}
+header{flex-direction:row}img{width:18%}
+h1{font-size:36px;margin:8px 0}h2,strong{font-size:22px;margin:4px 0}h3{font-size:15px}
+body,p,article p,time,.note{font-size:10pt;margin-block:5px}
+.grid{grid-template-columns:repeat(3,1fr);margin-top:8px}
+.cta{background:none;color:black;padding:0}
+}

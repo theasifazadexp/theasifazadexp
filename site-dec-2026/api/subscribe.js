@@ -53,10 +53,11 @@ export default async function handler(req, res) {
 <p>${hello}</p>
 <p>Here’s your key to Space: the corner of asifazad.com where I keep my apps, projects, templates and notes that aren’t ready for the feed yet.</p>
 <p><a href="${link}" style="display:inline-block;background:#0055FF;color:#fff;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:600">Open Space</a></p>
-<p>Open it on the device you want to use. The link works for 24 hours. Opening it also confirms your Digital Sage subscription.</p>
+<p>Open it on the device you want to use. The link works for 24 hours.</p>
+<p>To receive Digital Sage by email, <a href="https://digitalsage.substack.com/subscribe">complete your subscription on Substack</a>.</p>
 <p>If you didn’t ask for this, ignore this email and nothing happens.</p>
 <p>Asif</p></div>`;
-    const textBody = `${name ? `Hi ${name},` : "Hi,"}\n\nHere’s your key to Space: ${link}\n\nOpen it on the device you want to use. The link works for 24 hours. Opening it also confirms your Digital Sage subscription.\n\nIf you didn’t ask for this, ignore this email.\n\nAsif`;
+    const textBody = `${name ? `Hi ${name},` : "Hi,"}\n\nHere’s your key to Space: ${link}\n\nOpen it on the device you want to use. The link works for 24 hours.\n\nTo receive Digital Sage by email, complete your subscription at https://digitalsage.substack.com/subscribe\n\nIf you didn’t ask for this, ignore this email.\n\nAsif`;
 
     const mail = await fetch("https://api.resend.com/emails", {
       method: "POST",

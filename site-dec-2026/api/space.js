@@ -22,7 +22,7 @@ function shape(pages) {
       section: select(P.Section), slug: text(P.Slug), title: text(P.Name), status: select(P.Status), date: text(P.Date),
       summary: text(P.Summary), a: text(P["Why or What it was"]), b: text(P["What it does or What I did"]),
       stands: text(P["Where it stands"]), lesson: text(P.Lesson), link: url(P.Link), linkLabel: text(P["Link label"]),
-      media, video, order: num(P.Order),
+      media, video, gallery: text(P.Slug) === "onefold" ? (P.Media?.files || []).slice(0, 4).map((_, i) => `/api/media?id=${p.id}&field=gallery&index=${i}`) : [], order: num(P.Order),
     };
   }).sort((x, y) => x.order - y.order);
   const by = (s) => rows.filter((r) => r.section === s);
@@ -33,7 +33,7 @@ function shape(pages) {
 
   return {
     desk: by("Desk").slice(0, 3).map((r) => ({ title: r.title, date: r.date, summary: r.summary, slug: r.slug })),
-    apps: by("Apps").map((r) => ({ slug: r.slug, title: r.title, status: r.status, date: r.date, summary: r.summary, why: r.a, does: lines(r.b), stands: r.stands, video: r.video, poster: r.media })),
+    apps: by("Apps").map((r) => ({ slug: r.slug, title: r.title, status: r.status, date: r.date, summary: r.summary, why: r.a, does: lines(r.b), stands: r.stands, video: r.video, poster: r.media, gallery: r.gallery })),
     knowledge: by("Knowledge").map((r) => ({ slug: r.slug, title: r.title, example: r.summary, use: r.a, also: lines(r.b), link: r.link, linkLabel: r.linkLabel })),
     projects: by("Projects").map((r) => ({ slug: r.slug, title: r.title, date: r.date, status: r.status, what: r.a, did: r.b, now: r.stands, lesson: r.lesson, media: r.media, mediaAlt: r.summary, link: r.link, linkLabel: r.linkLabel })),
     business: { title: biz.title, date: biz.date, summary: biz.summary, what: biz.a, did: biz.b, now: biz.stands },

@@ -44,7 +44,10 @@ export default async function handler(req, res) {
       });
     }
 
-    const link = `${env("SITE_URL", "https://asifazad.com")}/api/verify?t=${encodeURIComponent(makeToken("link", email, 24 * 3600))}`;
+    // Preview confirmation links must return to the preview, never production.
+    const site = process.env.VERCEL_ENV === "preview" && process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}` : env("SITE_URL", "https://asifazad.com");
+    const link = `${site}/api/verify?t=${encodeURIComponent(makeToken("link", email, 24 * 3600))}`;
     const hello = name ? `Hi ${escapeHtml(name)},` : "Hi,";
     const html = `<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:#141414;max-width:480px">
 <p>${hello}</p>

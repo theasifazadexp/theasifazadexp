@@ -1,6 +1,12 @@
 // GET /api/space
 // Returns Space content from Notion, only to readers with a valid space_pass cookie.
-import { env, queryAll, readToken, text, select, url, num, firstFile } from "../lib/core.js";
+import { env, queryAll, readToken, text as notionText, select, url, num, firstFile } from "../lib/core.js";
+
+// Draft text must never be sent to a visitor, even if they inspect the API.
+const text = (property) => {
+  const value = notionText(property);
+  return /^DRAFT:/i.test(value.trimStart()) ? "" : value;
+};
 
 let cache = { at: 0, data: null };
 const TTL = 120_000; // two minutes; Notion file links last an hour

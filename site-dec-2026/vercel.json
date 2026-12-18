@@ -13,7 +13,17 @@
       "permanent": true
     },
     {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/about",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
       "destination": "/#about",
       "permanent": true
     },
@@ -23,7 +33,17 @@
       "permanent": true
     },
     {
+      "source": "/about-me/",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
       "source": "/features",
+      "destination": "/#features",
+      "permanent": true
+    },
+    {
+      "source": "/features/",
       "destination": "/#features",
       "permanent": true
     },
@@ -33,7 +53,17 @@
       "permanent": true
     },
     {
+      "source": "/digital-sage/",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
       "source": "/services",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
       "destination": "/#services",
       "permanent": true
     },
@@ -43,7 +73,17 @@
       "permanent": true
     },
     {
+      "source": "/experience/",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
       "source": "/work",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/work/",
       "destination": "/#work",
       "permanent": true
     },
@@ -53,7 +93,17 @@
       "permanent": true
     },
     {
+      "source": "/digital-sage/digital-strategy/",
+      "destination": "/#digital-strategy",
+      "permanent": true
+    },
+    {
       "source": "/services/digital-strategy",
+      "destination": "/#digital-strategy",
+      "permanent": true
+    },
+    {
+      "source": "/services/digital-strategy/",
       "destination": "/#digital-strategy",
       "permanent": true
     },
@@ -63,7 +113,17 @@
       "permanent": true
     },
     {
+      "source": "/digital-sage/personal-brand/",
+      "destination": "/#personal-brand",
+      "permanent": true
+    },
+    {
       "source": "/services/personal-brand",
+      "destination": "/#personal-brand",
+      "permanent": true
+    },
+    {
+      "source": "/services/personal-brand/",
       "destination": "/#personal-brand",
       "permanent": true
     },
@@ -73,7 +133,17 @@
       "permanent": true
     },
     {
+      "source": "/digital-sage/content-systems/",
+      "destination": "/#content-systems",
+      "permanent": true
+    },
+    {
       "source": "/services/content-systems",
+      "destination": "/#content-systems",
+      "permanent": true
+    },
+    {
+      "source": "/services/content-systems/",
       "destination": "/#content-systems",
       "permanent": true
     },
@@ -83,7 +153,17 @@
       "permanent": true
     },
     {
+      "source": "/digital-sage/strategic-partner/",
+      "destination": "/#strategic-partner",
+      "permanent": true
+    },
+    {
       "source": "/services/strategic-partner",
+      "destination": "/#strategic-partner",
+      "permanent": true
+    },
+    {
+      "source": "/services/strategic-partner/",
       "destination": "/#strategic-partner",
       "permanent": true
     },
@@ -93,7 +173,17 @@
       "permanent": true
     },
     {
+      "source": "/experience/the-interview-with-chotoazad/",
+      "destination": "/#interview",
+      "permanent": true
+    },
+    {
       "source": "/work/the-interview-with-chotoazad",
+      "destination": "/#interview",
+      "permanent": true
+    },
+    {
+      "source": "/work/the-interview-with-chotoazad/",
       "destination": "/#interview",
       "permanent": true
     },
@@ -103,7 +193,17 @@
       "permanent": true
     },
     {
+      "source": "/experience/mana-bay/",
+      "destination": "/#manabay",
+      "permanent": true
+    },
+    {
       "source": "/work/mana-bay",
+      "destination": "/#manabay",
+      "permanent": true
+    },
+    {
+      "source": "/work/mana-bay/",
       "destination": "/#manabay",
       "permanent": true
     },
@@ -113,7 +213,17 @@
       "permanent": true
     },
     {
+      "source": "/experience/coca-cola/",
+      "destination": "/#cocacola",
+      "permanent": true
+    },
+    {
       "source": "/work/coca-cola",
+      "destination": "/#cocacola",
+      "permanent": true
+    },
+    {
+      "source": "/work/coca-cola/",
       "destination": "/#cocacola",
       "permanent": true
     },
@@ -123,7 +233,17 @@
       "permanent": true
     },
     {
+      "source": "/experience/shakib-khan-youtube-channel/",
+      "destination": "/#shakib",
+      "permanent": true
+    },
+    {
       "source": "/work/shakib-khan-youtube-channel",
+      "destination": "/#shakib",
+      "permanent": true
+    },
+    {
+      "source": "/work/shakib-khan-youtube-channel/",
       "destination": "/#shakib",
       "permanent": true
     },
@@ -133,7 +253,17 @@
       "permanent": true
     },
     {
+      "source": "/experience/fifa-world-cup-2022-toffee/",
+      "destination": "/#fifa",
+      "permanent": true
+    },
+    {
       "source": "/work/fifa-world-cup-2022-toffee",
+      "destination": "/#fifa",
+      "permanent": true
+    },
+    {
+      "source": "/work/fifa-world-cup-2022-toffee/",
       "destination": "/#fifa",
       "permanent": true
     },
@@ -143,7 +273,17 @@
       "permanent": true
     },
     {
+      "source": "/experience/bongo-boom/",
+      "destination": "/#boom",
+      "permanent": true
+    },
+    {
       "source": "/work/bongo-boom",
+      "destination": "/#boom",
+      "permanent": true
+    },
+    {
+      "source": "/work/bongo-boom/",
       "destination": "/#boom",
       "permanent": true
     }

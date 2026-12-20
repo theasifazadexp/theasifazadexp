@@ -88,7 +88,7 @@ var c=document.getElementById('themeColor');if(c)c.setAttribute('content',t==='d
       <a class="tile t-pod" role="listitem" href="https://podcasts.apple.com/us/podcast/experience-with-asif-azad/id1518078947" target="_blank" rel="noopener" aria-label="Podcast: listen to Experience"><span class="tip"><b>Podcast</b>Listen to Experience</span><img class="stk" src="/assets/img/548f4ddce829.webp" alt="" draggable="false" width="44" height="44"></a>
       <span class="sep" aria-hidden="true"></span>
       <a class="tile t-call" role="listitem" href="https://cal.com/asif-azad/disco" target="_blank" rel="noopener" aria-label="Book a 1 on 1 call"><span class="tip"><b>Book a 1:1 call</b>Pick a time</span><img class="stk" src="/assets/img/4361d5f43402.webp" alt="" draggable="false" width="44" height="44"></a>
-      <a class="tile t-mail" role="listitem" href="mailto:mail@asifazad.com" aria-label="Reach out at mail@asifazad.com"><span class="tip"><b>Reach out</b>mail@asifazad.com</span><img class="stk" src="/assets/img/8f7599ada360.webp" alt="" draggable="false" width="44" height="44"></a>
+      <a class="tile t-mail" role="listitem" href="mailto:hi@asifazad.com" aria-label="Reach out at hi@asifazad.com"><span class="tip"><b>Reach out</b>hi@asifazad.com</span><img class="stk" src="/assets/img/8f7599ada360.webp" alt="" draggable="false" width="44" height="44"></a>
     </div>
   </div>
 
@@ -340,7 +340,7 @@ var c=document.getElementById('themeColor');if(c)c.setAttribute('content',t==='d
     <p>If there’s a problem worth solving, tell me what’s going on.</p>
     <div class="ctas">
       <a class="btn btn-dark" href="https://cal.com/asif-azad/disco" target="_blank" rel="noopener">Work with me ↗</a>
-      <a class="btn btn-light" href="mailto:mail@asifazad.com">Email me</a>
+      <a class="btn btn-light" href="mailto:hi@asifazad.com">Email me</a>
     </div>
     <div class="foot">
       <span>© <span id="yr">2026</span> Asif Bin Azad — A Digital Sage</span>
@@ -551,7 +551,7 @@ var c=document.getElementById('themeColor');if(c)c.setAttribute('content',t==='d
   /* copy email */
   var cb=document.getElementById('copyMail');
   if(cb){cb.addEventListener('click',function(){
-    var t='mail@asifazad.com',done=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy';},1600);};
+    var t='hi@asifazad.com',done=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy';},1600);};
     try{navigator.clipboard.writeText(t).then(done,fallback);}catch(e){fallback();}
     function fallback(){try{var i=document.createElement('textarea');i.value=t;i.setAttribute('readonly','');i.style.position='fixed';i.style.opacity='0';document.body.appendChild(i);i.select();document.execCommand('copy');document.body.removeChild(i);done();}catch(e){cb.textContent=t;}}
   });}

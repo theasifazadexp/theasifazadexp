@@ -1,6 +1,147 @@
 {
   "cleanUrls": true,
   "crons": [
-    { "path": "/api/sync", "schedule": "30 20 * * *" }
+    {
+      "path": "/api/sync",
+      "schedule": "30 20 * * *"
+    }
+  ],
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about",
+      "destination": "/#about",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-me",
+      "destination": "/#about",
+      "statusCode": 301
+    },
+    {
+      "source": "/work",
+      "destination": "/#work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services",
+      "destination": "/#services",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-sage",
+      "destination": "/#services",
+      "statusCode": 301
+    },
+    {
+      "source": "/features",
+      "destination": "/#features",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/the-interview-with-chotoazad",
+      "destination": "/#interview",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/mana-bay",
+      "destination": "/#manabay",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/coca-cola",
+      "destination": "/#cocacola",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/shakib-khan-youtube-channel",
+      "destination": "/#shakib",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/fifa-world-cup-2022-toffee",
+      "destination": "/#fifa",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/bongo-boom",
+      "destination": "/#boom",
+      "statusCode": 301
+    },
+    {
+      "source": "/experience/the-interview-with-chotoazad",
+      "destination": "/#interview",
+      "statusCode": 301
+    },
+    {
+      "source": "/experience/mana-bay",
+      "destination": "/#manabay",
+      "statusCode": 301
+    },
+    {
+      "source": "/experience/coca-cola",
+      "destination": "/#cocacola",
+      "statusCode": 301
+    },
+    {
+      "source": "/experience/shakib-khan-youtube-channel",
+      "destination": "/#shakib",
+      "statusCode": 301
+    },
+    {
+      "source": "/experience/fifa-world-cup-2022-toffee",
+      "destination": "/#fifa",
+      "statusCode": 301
+    },
+    {
+      "source": "/experience/bongo-boom",
+      "destination": "/#boom",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/digital-strategy",
+      "destination": "/#digital-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/personal-brand",
+      "destination": "/#personal-brand",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/content-systems",
+      "destination": "/#content-systems",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/strategic-partner",
+      "destination": "/#strategic-partner",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-sage/digital-strategy",
+      "destination": "/#digital-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-sage/personal-brand",
+      "destination": "/#personal-brand",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-sage/content-systems",
+      "destination": "/#content-systems",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-sage/strategic-partner",
+      "destination": "/#strategic-partner",
+      "statusCode": 301
+    }
   ]
 }

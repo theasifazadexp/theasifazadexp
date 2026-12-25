@@ -1448,7 +1448,7 @@ a.tq-s:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .bm .logos.bm-set li{flex:none;width:auto;padding:0 clamp(24px,3.6vw,46px)}
 @media (prefers-reduced-motion: reduce){.bm.is-live{overflow-x:auto}.bm.is-live .bm-track,.bm.is-live .bm-set li{animation:none}}
 
-/* Sage: short answers, right above the dock. The full conversation lives at sage.asifazad.com */
+/* Sir: short answers, right above the dock. */
 main .hero.hero{padding-bottom:126px!important}
 @media (hover:none),(max-width:560px){main .hero.hero{padding-bottom:128px!important}}
 :root:root #dock.dock.dock{position:relative!important;z-index:8}
@@ -1538,13 +1538,13 @@ main .hero.hero{padding-bottom:126px!important}
 
   <!-- DOCK -->
   <div class="dockwrap">
-    <!-- SAGE: short answers here; "Continue with Sage" opens sage.asifazad.com -->
+    <!-- Sir: quick answers with a discovery-call fallback -->
     <div class="sage" id="sage">
       <div class="sage-panel" id="sagePanel" hidden>
         <div class="sage-head">
           <span class="sage-mark" aria-hidden="true"><svg viewBox="0 0 120 64"><path d="M60 32 C 64 16, 72 6, 84 6 C 98 6, 108 18, 108 32 C 108 46, 98 58, 84 58 C 72 58, 64 48, 60 32 C 56 16, 48 6, 36 6 C 22 6, 12 18, 12 32 C 12 46, 22 58, 36 58 C 48 58, 56 48, 60 32 Z" fill="none" stroke="#5C86FF" stroke-width="10" stroke-linecap="round"/></svg></span>
-          <div class="sage-id"><b>Sage</b><span>A Brain built by Asif Azad’s personal Knowledge Base</span></div>
-          <button class="sage-x" id="sageX" type="button" aria-label="Close Sage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          <div class="sage-id"><b>Sir</b><span>Quick answers about Asif and his work</span></div>
+          <button class="sage-x" id="sageX" type="button" aria-label="Close Sir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
         </div>
         <div class="sage-body" aria-live="polite">
           <div class="sage-chips" id="sageChips">
@@ -1556,13 +1556,13 @@ main .hero.hero{padding-bottom:126px!important}
           <div class="sage-think" id="sageThink" hidden><svg class="sage-glow" viewBox="0 0 120 64" aria-hidden="true"><defs><linearGradient id="sageG2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FB0FF"/><stop offset="1" stop-color="#0055FF"/></linearGradient></defs><path d="M60 32 C 64 16, 72 6, 84 6 C 98 6, 108 18, 108 32 C 108 46, 98 58, 84 58 C 72 58, 64 48, 60 32 C 56 16, 48 6, 36 6 C 22 6, 12 18, 12 32 C 12 46, 22 58, 36 58 C 48 58, 56 48, 60 32 Z" pathLength="400" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="6.5"/><path class="sage-trail" d="M60 32 C 64 16, 72 6, 84 6 C 98 6, 108 18, 108 32 C 108 46, 98 58, 84 58 C 72 58, 64 48, 60 32 C 56 16, 48 6, 36 6 C 22 6, 12 18, 12 32 C 12 46, 22 58, 36 58 C 48 58, 56 48, 60 32 Z" pathLength="400" fill="none" stroke="url(#sageG2)" stroke-width="6.5" stroke-linecap="round"/></svg><span id="sageThinkT">Thinking</span></div>
           <div id="sageAns" hidden><p class="sage-asked" id="sageAsked"></p><p class="sage-text" id="sageText"></p><div class="sage-links" id="sageLinks"></div></div>
         </div>
-        <div><a class="sage-go" id="sageGo" href="https://sage.asifazad.com" target="_blank" rel="noopener">Continue with Sage ↗</a></div>
+        <div><a class="sage-go" id="sageGo" href="https://cal.com/asifazad/disco" target="_blank" rel="noopener">Talk to Asif ↗</a></div>
       </div>
       <form class="sage-bar" id="sageForm" role="search" autocomplete="off">
         <svg class="sage-inf sage-glow" viewBox="0 0 120 64" aria-hidden="true"><defs><linearGradient id="sageG1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FB0FF"/><stop offset="1" stop-color="#0055FF"/></linearGradient></defs><path d="M60 32 C 64 16, 72 6, 84 6 C 98 6, 108 18, 108 32 C 108 46, 98 58, 84 58 C 72 58, 64 48, 60 32 C 56 16, 48 6, 36 6 C 22 6, 12 18, 12 32 C 12 46, 22 58, 36 58 C 48 58, 56 48, 60 32 Z" pathLength="400" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="9"/><path class="sage-trail" d="M60 32 C 64 16, 72 6, 84 6 C 98 6, 108 18, 108 32 C 108 46, 98 58, 84 58 C 72 58, 64 48, 60 32 C 56 16, 48 6, 36 6 C 22 6, 12 18, 12 32 C 12 46, 22 58, 36 58 C 48 58, 56 48, 60 32 Z" pathLength="400" fill="none" stroke="url(#sageG1)" stroke-width="9" stroke-linecap="round"/></svg>
-        <label class="vh" for="sageQ">Ask Sage a question</label>
-        <input id="sageQ" name="q" type="text" maxlength="200" placeholder="Ask Sage anything" enterkeyhint="send" autocomplete="off">
-        <button class="sage-send" type="submit" aria-label="Ask Sage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+        <label class="vh" for="sageQ">Ask Sir a question</label>
+        <input id="sageQ" name="q" type="text" maxlength="200" placeholder="Ask Sir anything" enterkeyhint="send" autocomplete="off">
+        <button class="sage-send" type="submit" aria-label="Ask Sir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
       </form>
     </div>
     <div class="dock" id="dock" role="list" aria-label="Find me">
@@ -3073,14 +3073,13 @@ main .hero.hero{padding-bottom:126px!important}
 })();
 </script>
 <script>
-/* Sage: short answers on the landing page. For now they are written answers matched by keyword;
-   the live version can swap answer() for a call to Sage's own endpoint. */
+/* Sir: short answers on the landing page, matched by keyword. */
 (function(){
   var root=document.getElementById('sage'); if(!root) return;
   var $=function(id){return document.getElementById(id);};
   var form=$('sageForm'), input=$('sageQ'), panel=$('sagePanel'), chips=$('sageChips'), think=$('sageThink'), thinkT=$('sageThinkT'),
       ans=$('sageAns'), asked=$('sageAsked'), text=$('sageText'), links=$('sageLinks'), go=$('sageGo'), x=$('sageX');
-  var CAL='https://cal.com/asifazad/disco', SAGE='https://sage.asifazad.com';
+  var CAL='https://cal.com/asifazad/disco';
   var A={
     grow:{t:'Start with clarity, not more content. Digital Strategy gives you a written strategy and a 90-day roadmap: what to build, who it’s for and what to do next.',l:[['See Digital Strategy','#services','p'],['Book a discovery call',CAL,'s']]},
     help:{t:'Four ways: Digital Strategy, Personal Brand, Content Systems and Strategic Partner. Pick the one that fits, then book a call.',l:[['Ways to work together','#services','p'],['Book a discovery call',CAL,'s']]},
@@ -3092,7 +3091,7 @@ main .hero.hero{padding-bottom:126px!important}
     show:{t:'Experience with Asif Azad: long-form conversations for the deep dive. What they don’t teach you after graduation.',l:[['Watch on YouTube','https://www.youtube.com/@theasifazad','p'],['Apple Podcasts','https://podcasts.apple.com/us/podcast/experience-with-asif-azad/id1518078947','s']]},
     space:{t:'Space is my digital garden: apps, projects, notes and the things I keep coming back to. It opens with a free Digital Sage signup.',l:[['Step into Space','@data-space','p']]},
     contact:{t:'Quickest route: book a discovery call. Prefer email? Write to hi@asifazad.com.',l:[['Book a discovery call',CAL,'p'],['Email Asif','mailto:hi@asifazad.com?subject=Hello%20Asif','s']]},
-    deep:{t:'That one deserves more than a short answer. Continue with Sage for the full conversation.',l:[['Continue with Sage ↗','!go','p']]}
+    deep:{t:'That one deserves a longer conversation. You can book a discovery call with Asif.',l:[['Book a discovery call ↗',CAL,'p']]}
   };
   var R=[
     ['contact',/\b(call|book|talk|contact|e-?mail|meet|reach|hire)\b/],
@@ -3114,7 +3113,7 @@ main .hero.hero{padding-bottom:126px!important}
   }
   var timer=null;
   function view(w){ chips.hidden=w!=='chips'; think.hidden=w!=='think'; ans.hidden=w!=='ans'; }
-  function setOpen(v){ panel.hidden=!v; if(!v){ clearTimeout(timer); view('chips'); go.href=SAGE; } }
+  function setOpen(v){ panel.hidden=!v; if(!v){ clearTimeout(timer); view('chips'); go.href=CAL; } }
   function link(item){
     var el, target=item[1];
     if(target.charAt(0)==='@'){
@@ -3132,14 +3131,14 @@ main .hero.hero{padding-bottom:126px!important}
     q=(q||'').replace(/\s+/g,' ').trim(); if(!q) return;
     id=id||answer(q);
     setOpen(true); view('think'); thinkT.textContent='Thinking about “'+q+'”';
-    go.href=SAGE+'/?q='+encodeURIComponent(q);
+    go.href=CAL;
     clearTimeout(timer);
     timer=setTimeout(function(){
       var a=A[id]||A.deep;
       asked.textContent=q; text.textContent=a.t; links.textContent='';
       a.l.forEach(function(item){ links.appendChild(link(item)); });
       var again=document.createElement('button'); again.type='button'; again.className='t'; again.textContent='Ask something else';
-      again.addEventListener('click',function(){ view('chips'); go.href=SAGE; input.focus(); });
+      again.addEventListener('click',function(){ view('chips'); go.href=CAL; input.focus(); });
       links.appendChild(again);
       view('ans');
     },700);
